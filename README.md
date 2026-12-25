@@ -4,6 +4,11 @@ A Python-based Model Context Protocol (MCP) server that connects a MySQL invento
 
 ## Overview
 
+<img width="1906" height="1006" alt="inventory_management_system" src="https://github.com/user-attachments/assets/5311d0e7-d66c-41ce-9e3c-18237aec95aa" />
+
+
+
+
 This project enables Claude to inspect live inventory data from MySQL via a custom MCP server and render an interactive **Inventory Stock Dashboard** artifact with:
 
 * Summary KPI cards (Total units on hand, total items, average units per item, low-stock items).
